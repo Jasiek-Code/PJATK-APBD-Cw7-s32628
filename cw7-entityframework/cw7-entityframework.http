@@ -1,0 +1,6 @@
+@cw7_entityframework_HostAddress = http://localhost:5012
+
+GET {{cw7_entityframework_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
